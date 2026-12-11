@@ -15,6 +15,13 @@
 
 ### 🚀 About Me
 
+I am a **Junior Backend Developer** from Myanmar with a strong focus on building reliable server-side logic, structured relational databases, and clean application workflows. While I enjoy connecting features across full-stack interfaces, my core passion lies behind the scenes—designing how data flows, how business rules are enforced, and how applications stay organized as they grow.
+
+Working with **PHP**, **Laravel**, and **MySQL**, I enjoy turning real-world requirements into structured routes, controllers, models, migrations, and database schemas. Whether I am organizing product catalogs, categories, and payment workflows in **OnlineShop**, or structuring student matching logic and relational tables in **StudentPartnerMatcher**, I pay close attention to data consistency, clean code structure, and practical problem-solving.
+
+As a junior developer, I treat every bug, error log, and architecture challenge as a chance to build deeper fundamentals—learning better conventions, writing clearer queries, and developing dependable backend systems step by step.
+
+-
 - 🔭 Currently building **[OnlineShop](https://github.com/nannhsumyat/OnlineShop)** — full-featured e-commerce web application with catalog, category, and payment workflows.
 - 🌱 Deepening my craft in **Laravel**, clean backend architecture, database design, and full-stack web development.
 - 👯 Open to collaborating on **[StudentPartnerMatcher](https://github.com/nannhsumyat/StudentPartnerMatcher)** and academic/web software projects.
