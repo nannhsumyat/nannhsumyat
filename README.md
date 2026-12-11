@@ -118,15 +118,7 @@ Through projects like **OnlineShop** and **StudentPartnerMatcher**, I enjoy turn
 ### 📊 GitHub Analytics & Activity
 
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=nannhsumyat&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=nannhsumyat&layout=compact&langs_count=8&theme=tokyonight" alt="Top Languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com/?user=nannhsumyat&theme=tokyonight" alt="Contribution Streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nannhsumyat&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" alt="Contribution Activity & Commit Graph" />
-</p>
 
