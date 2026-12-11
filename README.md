@@ -15,8 +15,6 @@
 
 ### 🚀 About Me
 
-### 🚀 About Me
-
 I am a **Junior Backend Developer** from Myanmar focused on building reliable server-side logic, relational databases, and clean web workflows using **PHP**, **Laravel**, and **MySQL**.
 
 Through projects like **OnlineShop** and **StudentPartnerMatcher**, I enjoy turning real-world requirements into structured routes, controllers, and normalized database schemas while continuously strengthening my backend fundamentals.
