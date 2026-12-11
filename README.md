@@ -21,7 +21,6 @@ Working with **PHP**, **Laravel**, and **MySQL**, I enjoy turning real-world req
 
 As a junior developer, I treat every bug, error log, and architecture challenge as a chance to build deeper fundamentals—learning better conventions, writing clearer queries, and developing dependable backend systems step by step.
 
--
 - 🔭 Currently building **[OnlineShop](https://github.com/nannhsumyat/OnlineShop)** — full-featured e-commerce web application with catalog, category, and payment workflows.
 - 🌱 Deepening my craft in **Laravel**, clean backend architecture, database design, and full-stack web development.
 - 👯 Open to collaborating on **[StudentPartnerMatcher](https://github.com/nannhsumyat/StudentPartnerMatcher)** and academic/web software projects.
